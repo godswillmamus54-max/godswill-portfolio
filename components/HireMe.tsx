@@ -2,6 +2,14 @@
 
 const services = [
   {
+    title: "Human-in-the-Loop AI Operations",
+    description: "Design review gates, structured approval records, auditable report pipelines and local dashboards that keep consequential AI actions under human supervision.",
+  },
+  {
+    title: "Editorial & Multilingual Automation",
+    description: "Connect content intake, classification, summarization, image handling and multilingual translation with review-first workflows and traceable records.",
+  },
+  {
     title: "AI Agents & Agentic Workflows",
     description:
       "Build AI agents that process information, use tools, follow structured workflows, and automate business actions with controlled execution.",
@@ -40,6 +48,12 @@ const technologies = [
   "Multi-Agent Systems",
   "Model Context Protocol (MCP)",
   "OpenAI",
+  "OpenRouter",
+  "Google Cloud",
+  "PostgreSQL",
+  "SQLite",
+  "Next.js",
+  "Caddy",
   "n8n",
   "Python",
   "JavaScript",

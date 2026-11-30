@@ -92,7 +92,8 @@ export default function Hero() {
             <span className="text-cyan-400">n8n</span>,{" "}
             <span className="text-cyan-400">REST APIs</span>,{" "}
             <span className="text-cyan-400">Docker</span>, and{" "}
-            <span className="text-cyan-400">AWS</span> to design systems
+            <span className="text-cyan-400">AWS</span>, Google Cloud,
+            OpenRouter, PostgreSQL and Next.js to design systems
             that reduce manual work, improve operations, and connect
             intelligent AI capabilities with real business processes.
           </p>

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Professional portfolio of Ogheneochuko Godswill, an AI Automation Engineer and DevOps & Cloud Engineer building production-ready AI systems, workflow automation, cloud infrastructure, and intelligent business solutions.",
+    "Portfolio of Ogheneochuko Godswill, AI Automation Engineer building agentic systems, human-reviewed multilingual automation, cloud infrastructure and local AI operations dashboards.",
 
   keywords: [
     "Ogheneochuko Godswill",
@@ -38,6 +38,11 @@ export const metadata: Metadata = {
     "AI Agents",
     "OpenAI",
     "Cloud Automation",
+    "Google Cloud",
+    "OpenRouter",
+    "Human in the Loop",
+    "Multilingual Automation",
+    "AI Operations Dashboard",
     "Workflow Automation",
     "Nigeria",
     "Abuja",

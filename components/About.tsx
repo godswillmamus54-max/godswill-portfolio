@@ -65,11 +65,19 @@ export default function About() {
             <p className="mb-6 leading-8 text-gray-300">
               I also work across{" "}
               <span className="text-cyan-400">Docker</span>,{" "}
-              <span className="text-cyan-400">AWS</span>, Ubuntu Linux,
+              <span className="text-cyan-400">AWS</span>, Google Cloud, Caddy, Ubuntu Linux,
               Nginx, Cloudflare, Git, and modern web technologies. This
               allows me to connect intelligent AI capabilities with the
               infrastructure and integrations required to run useful
               automation systems.
+            </p>
+
+            <p className="mb-6 leading-8 text-gray-300">
+              Recent work includes multilingual editorial automation, human approval
+              interfaces, cloud-hosted n8n infrastructure and a local AI operations
+              dashboard. I use OpenRouter, managed PostgreSQL, cloud object storage,
+              structured report imports and audit records to connect AI outputs with
+              practical business systems.
             </p>
 
             <p className="leading-8 text-gray-300">

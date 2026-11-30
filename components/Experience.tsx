@@ -4,6 +4,20 @@ import { motion } from "framer-motion";
 
 const experience = [
   {
+    year: "Nov 2026 – Present",
+    title: "AI Automation Engineer — Project Engagement",
+    company: "Multilingual Media & Business Automation",
+    description:
+      "Contributing to an AI automation project covering editorial research, image processing, translation and human review. Configured containerized n8n on Google Cloud with HTTPS, and worked on managed PostgreSQL integration, OpenRouter-based processing and cloud object storage. Individual components are tested; end-to-end production delivery is ongoing.",
+  },
+  {
+    year: "Nov 2026",
+    title: "AI Synapse HQ — Personal Operations Platform",
+    company: "Independent Project",
+    description:
+      "Built a local Next.js and SQLite dashboard for reports, tasks, approval records and audit events. Configured nine reusable AI skills and five recurring intelligence schedules. Verified local file and terminal operations, repository metadata access, report import and duplicate prevention; automatic synchronization is the next milestone.",
+  },
+  {
     year: "2026",
     title: "AI Agents & Automation Engineer",
     company: "AgenticX AI Labs",

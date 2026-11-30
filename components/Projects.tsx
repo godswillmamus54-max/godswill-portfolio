@@ -6,6 +6,36 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
+    title: "AI Synapse HQ — Personal AI Operations",
+    description: "Built a local-first operations dashboard that consolidates AI research, scheduled intelligence, task tracking, approval records and integration evidence. Nine reusable skills and five recurring automations are configured; the dashboard has a tested SQLite report importer, audit trail and loopback-only deployment. Automatic cloud report synchronization remains under development.",
+    image: "",
+    tech: ["Next.js", "TypeScript", "SQLite", "Tailwind CSS", "ChatGPT Skills", "Codex", "MCP"],
+    github: "#",
+    demo: "#",
+    status: "Local MVP · Tested",
+    caseStudy: "/projects/ai-synapse-hq",
+  },
+  {
+    title: "Multilingual Editorial Automation",
+    description: "Developing a human-reviewed news intelligence pipeline that connects article intake, classification, summarization, editorial image planning and multilingual translation. Tested image generation and cloud storage integration, with article identity preserved across processing stages. Full production publishing and language coverage remain under validation.",
+    image: "",
+    tech: ["n8n", "OpenRouter", "PostgreSQL", "Google Cloud", "Cloud Storage", "Structured Outputs"],
+    github: "#",
+    demo: "#",
+    status: "Active Engineering · Components Tested",
+    caseStudy: "/projects/editorial-automation",
+  },
+  {
+    title: "Human-in-the-Loop Approval Portal",
+    description: "Built and locally tested a Next.js approval interface for AI automation, with protected API requests, JSON validation and n8n webhook integration. Designed to keep editorial and other consequential decisions under human control; production authorization and full integration testing remain in scope.",
+    image: "",
+    tech: ["Next.js", "TypeScript", "REST APIs", "n8n", "Webhooks", "Human Review"],
+    github: "#",
+    demo: "#",
+    status: "Local Prototype · Tested",
+    caseStudy: "/projects/editorial-automation#human-review",
+  },
+  {
     title: "Multi-Agent Workflow with LangGraph",
     description:
       "A stateful multi-agent workflow built with LangGraph using a Planner → Worker → Reviewer architecture. The system uses explicit shared state, conditional routing, structured reviewer decisions, feedback-driven revision, and bounded escalation after consecutive reviewer rejections.",
@@ -298,13 +328,23 @@ export default function Projects() {
             >
               {/* Project Image */}
               <div className="relative h-64 overflow-hidden">
-                <Image
-                  src={project.image}
-                  alt={`${project.title} architecture`}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition duration-500 hover:scale-105"
-                />
+                {project.image ? (
+                  <Image
+                    src={project.image}
+                    alt={`${project.title} architecture`}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover transition duration-500 hover:scale-105"
+                  />
+                ) : (
+                  <div className="flex h-full flex-col justify-center bg-gradient-to-br from-slate-950 via-slate-800 to-cyan-950 px-8 pt-6">
+                    <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-300">System overview</p>
+                    <p className="mt-4 text-2xl font-bold">{project.title}</p>
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {project.tech.slice(0, 4).map((tech) => <span key={tech} className="rounded-lg border border-cyan-500/30 px-3 py-2 text-xs text-cyan-200">{tech}</span>)}
+                    </div>
+                  </div>
+                )}
 
                 <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-slate-950/90 to-transparent" />
 
@@ -338,12 +378,18 @@ export default function Projects() {
 
                 {/* Links */}
                 {(
+                  ("caseStudy" in project && !!project.caseStudy) ||
                   project.github !== "#" ||
                   project.demo !== "#" ||
                   project.title.includes("BillFlow") ||
                   project.title.includes("MT5 XAUUSD Automated Trading Agent")
                 ) && (
                   <div className="mt-8 flex flex-wrap gap-6">
+                    {"caseStudy" in project && project.caseStudy && (
+                      <a href={project.caseStudy} className="flex items-center gap-2 font-medium text-cyan-400 transition hover:text-cyan-300">
+                        <FaExternalLinkAlt /> Case Study
+                      </a>
+                    )}
                     {project.github !== "#" && (
                       <a
                         href={project.github}
